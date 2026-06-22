@@ -1,0 +1,137 @@
+{
+  "tests": {
+    "complex_query": {
+      "test_scenario": "complex_query",
+      "baseline_avg_time": 0.10021042823791504,
+      "baseline_steps_captured": 21,
+      "baseline_errors": 0,
+      "framework_avg_time": 0.10035467147827148,
+      "framework_steps_captured": 21,
+      "framework_errors": 0,
+      "trace_completeness": 0.42857142857142855,
+      "trace_node_count": 18,
+      "trace_edge_count": 0,
+      "latency_overhead": 0.14394034921594145,
+      "latency_overhead_absolute": 0.0001442432403564453,
+      "avg_steps_to_debug_baseline": 63,
+      "avg_steps_to_debug_framework": 18,
+      "debugging_improvement": 71.42857142857143
+    },
+    "medium_query": {
+      "test_scenario": "medium_query",
+      "baseline_avg_time": 0.11684409777323405,
+      "baseline_steps_captured": 21,
+      "baseline_errors": 0,
+      "framework_avg_time": 0.11699096361796062,
+      "framework_steps_captured": 21,
+      "framework_errors": 0,
+      "trace_completeness": 0.42857142857142855,
+      "trace_node_count": 18,
+      "trace_edge_count": 0,
+      "latency_overhead": 0.12569384977544465,
+      "latency_overhead_absolute": 0.0001468658447265625,
+      "avg_steps_to_debug_baseline": 63,
+      "avg_steps_to_debug_framework": 18,
+      "debugging_improvement": 71.42857142857143
+    },
+    "simple_query": {
+      "test_scenario": "simple_query",
+      "baseline_avg_time": 0.18194973468780518,
+      "baseline_steps_captured": 15,
+      "baseline_errors": 0,
+      "framework_avg_time": 0.18219765027364096,
+      "framework_steps_captured": 15,
+      "framework_errors": 0,
+      "trace_completeness": 0.6333333333333333,
+      "trace_node_count": 19,
+      "trace_edge_count": 3,
+      "latency_overhead": 0.13625498617030962,
+      "latency_overhead_absolute": 0.000247915585835784,
+      "avg_steps_to_debug_baseline": 45,
+      "avg_steps_to_debug_framework": 19,
+      "debugging_improvement": 57.77777777777777
+    }
+  },
+  "raw_executions": [
+    {
+      "test_name": "simple_query",
+      "agent_type": "baseline",
+      "execution_time": 0.23037322362263998,
+      "steps_executed": 15,
+      "trace_nodes": 0,
+      "trace_edges": 0,
+      "errors_encountered": 0,
+      "success": true
+    },
+    {
+      "test_name": "simple_query",
+      "agent_type": "framework",
+      "execution_time": 0.23068507512410483,
+      "steps_executed": 15,
+      "trace_nodes": 21,
+      "trace_edges": 6,
+      "errors_encountered": 0,
+      "success": true
+    },
+    {
+      "test_name": "simple_query",
+      "agent_type": "baseline",
+      "execution_time": 0.13352624575297037,
+      "steps_executed": 21,
+      "trace_nodes": 0,
+      "trace_edges": 0,
+      "errors_encountered": 0,
+      "success": true
+    },
+    {
+      "test_name": "simple_query",
+      "agent_type": "framework",
+      "execution_time": 0.1337102254231771,
+      "steps_executed": 21,
+      "trace_nodes": 18,
+      "trace_edges": 0,
+      "errors_encountered": 0,
+      "success": true
+    },
+    {
+      "test_name": "medium_query",
+      "agent_type": "baseline",
+      "execution_time": 0.11684409777323405,
+      "steps_executed": 21,
+      "trace_nodes": 0,
+      "trace_edges": 0,
+      "errors_encountered": 0,
+      "success": true
+    },
+    {
+      "test_name": "medium_query",
+      "agent_type": "framework",
+      "execution_time": 0.11699096361796062,
+      "steps_executed": 21,
+      "trace_nodes": 18,
+      "trace_edges": 0,
+      "errors_encountered": 0,
+      "success": true
+    },
+    {
+      "test_name": "complex_query",
+      "agent_type": "baseline",
+      "execution_time": 0.10021042823791504,
+      "steps_executed": 21,
+      "trace_nodes": 0,
+      "trace_edges": 0,
+      "errors_encountered": 0,
+      "success": true
+    },
+    {
+      "test_name": "complex_query",
+      "agent_type": "framework",
+      "execution_time": 0.10035467147827148,
+      "steps_executed": 21,
+      "trace_nodes": 18,
+      "trace_edges": 0,
+      "errors_encountered": 0,
+      "success": true
+    }
+  ]
+}

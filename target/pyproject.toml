@@ -1,0 +1,51 @@
+[project]
+name = "agentic-framework"
+version = "2.0.0"
+description = "Unified Framework for Reliable Agentic Systems (Moralles et al. 2026) — Big Bang rewrite from the PoC harness. See ../_reversa_sdd/migration/handoff.md."
+readme = "README.md"
+requires-python = ">=3.10"
+# Core is pure stdlib (provenance, agents, in_process transport, evaluation).
+# The in_process transport is the dependency-free deterministic oracle.
+dependencies = []
+
+[project.optional-dependencies]
+# Real MCP transport (interoperability layer). Gated to py>=3.10.
+mcp = ["mcp>=1.0.0,<2.0.0"]
+# Dashboards / charts (reporting visualizations).
+viz = ["numpy>=1.24", "matplotlib>=3.8"]
+# Optional accelerator for the inferential stats (Wilcoxon). The stdlib
+# implementation is the source of truth; scipy only validates/accelerates.
+stats = ["scipy>=1.10"]
+# Everything.
+all = ["mcp>=1.0.0,<2.0.0", "numpy>=1.24", "matplotlib>=3.8", "scipy>=1.10"]
+
+[project.scripts]
+af-experiments = "agentic_framework.evaluation.runner:main"
+af-campaign = "agentic_framework.evaluation.campaign:main"
+af-report = "agentic_framework.reporting.report:main"
+af-visualize = "agentic_framework.reporting.visualize:main"
+af-export = "agentic_framework.reporting.export:main"
+af-methods = "agentic_framework.reporting.methods:main"
+af-build-subset = "agentic_framework.repro.build_subset:main"
+af-verify = "agentic_framework.repro.verify:main"
+af-reproduce = "agentic_framework.repro.reproduce:main"
+af-mcp-server = "agentic_framework.interop.adapters.mcp_server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agentic_framework"]
+
+[tool.uv]
+# uv-managed (substitui pip — requisito do migration_brief). Lockfile: uv.lock.
+package = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]

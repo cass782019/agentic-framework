@@ -1,0 +1,16 @@
+% generated from metrics_summary.json — do not edit by hand
+\begin{table}[t]
+\centering
+\caption{Instrumentation overhead by scenario and transport (paired; Wilcoxon signed-rank, 95\% bootstrap CI of the mean paired delta).}
+\label{tab:overhead}
+\begin{tabular}{llrrrr}
+\toprule
+Scenario & Transport & Overhead (\%) & 95\% CI ($\Delta$ s) & Wilcoxon $p$ & $n$ \\
+\midrule
+real\_simple & in\_process & 218.957 & [4.55e-05, 6.73e-05] & 0.002 & 10 \\
+real\_medium & in\_process & 187.115 & [3.10e-05, 4.07e-05] & $<$0.001 & 12 \\
+real\_complex & in\_process & 278.984 & [3.76e-05, 5.08e-05] & $<$0.001 & 12 \\
+real\_error & in\_process & 288.029 & [1.99e-05, 6.48e-05] & 0.004 & 9 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,20 @@
+{
+  "salt_id": "salt-2026-06-22",
+  "seed": 20260622,
+  "per_stratum": 15,
+  "hash_algo": "hmac-sha256",
+  "anonymized": true,
+  "redacted_columns": [
+    "Step Name",
+    "Question Details"
+  ],
+  "strata": {
+    "simple": 15,
+    "medium": 15,
+    "complex": 15,
+    "error": 15
+  },
+  "subset_sha256": "d3dea3306537fde211e20263acd5cbc5c9f08fa75202525dd247c0f718024bf6",
+  "row_count": 60,
+  "built_by": "agentic-framework 2.0.0"
+}

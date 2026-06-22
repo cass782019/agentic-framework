@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large input dataset (exceeds GitHub 100MB limit) — provide separately
+dados/
+*.csv
+
+# Reversa / AI tooling (not part of the project deliverable)
+.reversa/
+.agents/
+.claude/
+.amazonq/
+.continue/
+.kiro/
+_reversa_forward/
+_reversa_sdd/
+.clinerules
+.cursorrules
+.windsurfrules
+.roorules
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+CONVENTIONS.md
+skills-lock.json
+install.ps1
+
+# OS
+.DS_Store
+Thumbs.db

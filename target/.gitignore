@@ -1,0 +1,15 @@
+# uv-managed virtualenv (recreate with `uv sync --extra all`)
+.venv/
+
+# generated experiment outputs
+results/
+
+# stray harness state
+.claude/
+
+# python caches / build
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/

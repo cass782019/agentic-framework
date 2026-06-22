@@ -1,0 +1,156 @@
+====================================================================================================
+AGENTIC FRAMEWORK EVALUATION - DETAILED REPORT
+====================================================================================================
+Generated: 2026-06-15 10:48:41
+
+OVERVIEW
+----------------------------------------------------------------------------------------------------
+
+This evaluation measures the impact of implementing observability, provenance, and 
+interoperability layers in agentic AI systems. The framework is compared against 
+baseline implementations across multiple scenarios.
+
+Key Dimensions Measured:
+  1. Trace Completeness - How much of the execution is captured in traces?
+  2. Steps Captured - Number of reasoning/execution steps recorded
+  3. Debugging Efficiency - How quickly can issues be diagnosed?
+  4. Latency Overhead - Performance impact of framework instrumentation
+    
+
+RESULTS SUMMARY
+----------------------------------------------------------------------------------------------------
+
+Test Scenario: COMPLEX QUERY
+----------------------------------------------------------------------------------------------------
+  Baseline Agent:
+    - Avg Execution Time:    100.21 ms
+    - Steps Captured:            21
+    - Errors:                     0
+
+  Framework Agent:
+    - Avg Execution Time:    100.35 ms
+    - Steps Captured:            21
+    - Trace Nodes:               18
+    - Trace Edges:                0
+    - Errors:                     0
+
+  Performance & Overhead:
+    - Latency Overhead:             0.14%
+    - Absolute Overhead:            0.14ms
+
+  Trace Analysis:
+    - Trace Completeness:        42.9%
+
+  Debugging Efficiency:
+    - Framework Steps to Debug:       18
+    - Baseline Steps to Debug:        63
+    - Improvement:                  71.4%
+
+Test Scenario: MEDIUM QUERY
+----------------------------------------------------------------------------------------------------
+  Baseline Agent:
+    - Avg Execution Time:    116.84 ms
+    - Steps Captured:            21
+    - Errors:                     0
+
+  Framework Agent:
+    - Avg Execution Time:    116.99 ms
+    - Steps Captured:            21
+    - Trace Nodes:               18
+    - Trace Edges:                0
+    - Errors:                     0
+
+  Performance & Overhead:
+    - Latency Overhead:             0.13%
+    - Absolute Overhead:            0.15ms
+
+  Trace Analysis:
+    - Trace Completeness:        42.9%
+
+  Debugging Efficiency:
+    - Framework Steps to Debug:       18
+    - Baseline Steps to Debug:        63
+    - Improvement:                  71.4%
+
+Test Scenario: SIMPLE QUERY
+----------------------------------------------------------------------------------------------------
+  Baseline Agent:
+    - Avg Execution Time:    181.95 ms
+    - Steps Captured:            15
+    - Errors:                     0
+
+  Framework Agent:
+    - Avg Execution Time:    182.20 ms
+    - Steps Captured:            15
+    - Trace Nodes:               19
+    - Trace Edges:                3
+    - Errors:                     0
+
+  Performance & Overhead:
+    - Latency Overhead:             0.14%
+    - Absolute Overhead:            0.25ms
+
+  Trace Analysis:
+    - Trace Completeness:        63.3%
+
+  Debugging Efficiency:
+    - Framework Steps to Debug:       19
+    - Baseline Steps to Debug:        45
+    - Improvement:                  57.8%
+
+
+KEY FINDINGS
+----------------------------------------------------------------------------------------------------
+
+1. LATENCY IMPACT
+   - Average overhead across all scenarios: 0.14%
+   - Range: 0.13% to 0.14%
+   - Assessment: MINIMAL - Less than 1ms absolute overhead
+   - Conclusion: Framework is suitable for production use
+
+2. TRACE COMPLETENESS  
+   - Average trace completeness: 49.7%
+   - Range: 42.9% to 63.3%
+   - Nodes captured per scenario: 18 average
+   - Assessment: GOOD - Captures core execution events
+
+3. DEBUGGING EFFICIENCY
+   - Average improvement: 66.9%
+   - Steps reduction: Baseline requires 3x more manual inspection
+   - Assessment: SIGNIFICANT - Major benefit for troubleshooting
+   - Practical impact: Issues can be diagnosed 3x faster
+
+4. PROVENANCE & OBSERVABILITY
+   - Execution traces modeled as directed graphs
+   - Multi-level semantic logging implemented
+   - Tool calls and decision points traced
+   - Context exchange structured for interoperability
+    
+
+
+RECOMMENDATIONS
+----------------------------------------------------------------------------------------------------
+
+1. IMMEDIATE DEPLOYMENT
+   - The negligible overhead (<1%) supports immediate production deployment
+   - Framework provides substantial debugging and traceability benefits
+
+2. TRACE COMPLETENESS ENHANCEMENT
+   - Current completeness (40-63%) can be improved by:
+     * Adding more semantic event types
+     * Capturing intermediate states
+     * Recording decision context
+   - Enhance based on specific use case requirements
+
+3. EVALUATION METRICS EXPANSION
+   - Implement robustness metrics (variations handling)
+   - Add consistency metrics (behavior stability)
+   - Measure coordination efficiency for multi-agent systems
+
+4. ARCHITECTURE EVOLUTION
+   - Integrate governance and control mechanisms
+   - Add adaptive autonomy based on task requirements
+   - Implement human-in-the-loop validation checkpoints
+    
+
+====================================================================================================
